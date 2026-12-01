@@ -1,5 +1,6 @@
 -- Digits and all printable ASCII punctuation after a letter code are literal input.
 -- Semicolon starts one temporary ASCII token; Alt+semicolon does the same.
+-- Tab after a lone semicolon opens the slash-prefixed symbol codes.
 -- Confirm a literal token with Space or Enter; Escape cancels it.
 -- A punctuation key typed right after a committed digit or letter is read
 -- literally, so 3 . 1 4 gives 3.14 and 10 : 30 gives 10:30.
@@ -8,7 +9,7 @@
 -- Chinese/English state that was in use before saving.
 local M = {}
 local ACCEPTED, NOOP = 1, 2
-local RETURN, KP_ENTER, BACKSPACE, SPACE = 0xff0d, 0xff8d, 0xff08, 0x20
+local RETURN, KP_ENTER, BACKSPACE, TAB, SPACE = 0xff0d, 0xff8d, 0xff08, 0xff09, 0x20
 
 -- US-keyboard Shift symbol pairs. Some frontends report the shifted keysym,
 -- others can retain the base key together with the Shift modifier.
@@ -226,6 +227,12 @@ function M.processor(key, env)
     return NOOP
   end
   local temporary_ascii = input:sub(1, 1) == ';'
+  if input == ';' and code == TAB and not key:shift() then
+    ctx:pop_input(1)
+    ctx:push_input('/')
+    last_char = ''
+    return ACCEPTED
+  end
   if temporary_ascii or raw_input(input) then
     if code == SPACE or code == RETURN or code == KP_ENTER then
       local text = temporary_ascii and input:sub(2) or input
