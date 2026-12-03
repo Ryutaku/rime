@@ -13,11 +13,13 @@ patch:
   - navigator
   - express_editor
   engine/translators:
+  - lua_translator@*date_time
   - lua_translator@*number_input*translator
   - table_translator@custom_phrase
   - punct_translator
   - reverse_lookup_translator
   - table_translator
+  recognizer/patterns/date_time: '^(date|time)$'
   recognizer/patterns/raw_numbers: ^[A-Za-z].*[0-9].*$
   recognizer/patterns/raw_symbols: '^[A-Za-z].*[\x21-\x2F\x3A-\x40\x5B-\x60\x7B-\x7E].*$'
   recognizer/patterns/semicolon_ascii: ^;.*$
