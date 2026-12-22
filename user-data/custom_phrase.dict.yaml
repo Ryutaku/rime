@@ -1,12 +1,14 @@
-# Rime table
-# coding: utf-8
-# 自定义短语：每行依次为文字、字母编码、权重，各字段用一个 Tab 分隔。
-# 修改后请右键小狼毫，选择“重新部署”。
-# 编码只能用字母；数字已配置为原文输入。
-# 以下为格式示例，去掉行首的 # 和空格即可启用：
-# 项目管理	zzxm	100
-# √	zzdg	100
-# ×	zzch	100
+# Rime dictionary
+# 手工自造词：每行依次为文字、字母编码、权重，各字段用一个 Tab 分隔。
+# 通过 wubi86.dict.yaml 导入主词库，与主词库共享动态词频排序。
+# 可通过 Ctrl+Shift+= / Ctrl+Shift+- 维护，手动修改后请右键小狼毫选择「重新部署」。
+---
+name: custom_phrase
+version: "2026.12.22"
+sort: by_weight
+columns: [text, code, weight]
+...
+
 联调	buym	100
 微信	tmwy	100
 色值	qcwf	100
@@ -85,3 +87,40 @@
 雅黑	ahlf	100
 鹈鹕	uxde	100
 煤价	oaww	100
+人话	wwyt	100
+运维	fcxw	100
+迭代	rwwa	100
+入参	tycd	100
+全权	wgsc	100
+电蚊香	jjtj	100
+宝丰	pgdh	100
+锁死	qigq	100
+洋工	iuaa	100
+端点	umhk	100
+直连	fhlp	100
+单卡	ujhh	100
+会议室	wypg	100
+提额	rjpt	100
+建行	vftf	100
+推演	rwip	100
+倒排	wgrd	100
+自建	thvf	100
+英伟达	awdp	100
+摊开	rcga	100
+率定	yxpg	100
+指路	rxkh	100
+乱糟糟	toog	100
+光谷	iqww	100
+手搓	rtru	100
+缩量	xpjg	100
+炸裂	otgq	100
+总览	ukjt	100
+快捷方式	nrya	100
+噪点	kkhk	100
+扣费	rkxj	100
+拨付	rnwf	100
+放行	yttf	100
+示数	fiov	100
+防御	bytr	100
+火花塞	oapf	100
+碾压	dndf	100

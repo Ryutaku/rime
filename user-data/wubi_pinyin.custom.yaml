@@ -15,7 +15,6 @@ patch:
   engine/translators:
   - lua_translator@*date_time
   - lua_translator@*number_input*translator
-  - table_translator@custom_phrase
   - punct_translator
   - reverse_lookup_translator
   - table_translator
@@ -24,16 +23,9 @@ patch:
   recognizer/patterns/raw_symbols: '^[A-Za-z].*[\x21-\x2F\x3A-\x40\x5B-\x60\x7B-\x7E].*$'
   recognizer/patterns/semicolon_ascii: ^;.*$
   style/label_format: ''
-  custom_phrase:
-    dictionary: ''
-    user_dict: custom_phrase
-    db_class: stabledb
-    enable_completion: false
-    enable_sentence: false
-    initial_quality: 10
   translator/enable_user_dict: true
   # 关闭自动造词：不再把上屏过的多字文本自动编码写入用户词典。
-  # 手动造词（Ctrl+Shift+= 造词窗口，保存到 custom_phrase.txt）不受影响。
+  # 手动造词（Ctrl+Shift+= 造词窗口，保存到 custom_phrase.dict.yaml 并导入 wubi86）不受影响。
   translator/enable_encoder: false
   translator/encode_commit_history: false
   punctuator/import_preset: symbols

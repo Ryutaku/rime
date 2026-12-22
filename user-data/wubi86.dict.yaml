@@ -38,6 +38,7 @@ encoder:
       formula: "AaBaCaZa"
 import_tables:
   - wubi86_extra
+  - custom_phrase
 ...
 
 工	a	99454797	aa

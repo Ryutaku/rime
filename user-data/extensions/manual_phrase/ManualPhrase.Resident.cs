@@ -533,38 +533,7 @@ internal sealed class ManualPhraseForm : Form
 
     private void WritePhrase(string text, string entryCode)
     {
-        string target = Path.Combine(root, "custom_phrase.txt");
-        var result = new List<string>();
-        bool found = false;
-        if (File.Exists(target))
-        {
-            foreach (string line in File.ReadAllLines(target, Encoding.UTF8))
-            {
-                string[] fields = line.Split('\t');
-                if (!line.StartsWith("#") && fields.Length >= 2 &&
-                    fields[0] == text && fields[1] == entryCode)
-                {
-                    if (!found) result.Add(text + "\t" + entryCode + "\t100");
-                    found = true;
-                }
-                else result.Add(line);
-            }
-        }
-        else
-        {
-            result.Add("# Rime table");
-            result.Add("# coding: utf-8");
-        }
-        if (!found) result.Add(text + "\t" + entryCode + "\t100");
-        string backups = Path.Combine(root, "backups", "manual_phrase");
-        Directory.CreateDirectory(backups);
-        if (File.Exists(target))
-            File.Copy(target, Path.Combine(backups,
-                "custom_phrase-" + DateTime.Now.ToString("yyyyMMdd-HHmmss-fff") + ".txt"), false);
-        string temp = Path.Combine(root, ".manual_phrase-" + Guid.NewGuid().ToString("N") + ".tmp");
-        File.WriteAllLines(temp, result.ToArray(), new UTF8Encoding(false));
-        if (File.Exists(target)) File.Replace(temp, target, null);
-        else File.Move(temp, target);
+        ManualPhraseStore.Add(root, text, entryCode);
     }
 
     private static string FindDeployer()
