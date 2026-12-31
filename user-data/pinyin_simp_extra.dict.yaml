@@ -3,7 +3,7 @@
 # Keep manual phrases and learned user dictionaries separate.
 ---
 name: pinyin_simp_extra
-version: "2026.11.17"
+version: "2026.12.31.141915"
 sort: by_weight
 columns: [text, code, weight]
 ...
@@ -229,3 +229,1504 @@ columns: [text, code, weight]
 闲鱼	xian yu	1000
 鼻咽癌	bi yan ai	1000
 顺铂	shun bo	1000
+
+# 日常常用
+没事的	mei shi de	1000
+不客气	bu ke qi	1000
+不用谢	bu yong xie	1000
+打扰了	da rao le	1000
+谢谢你	xie xie ni	1000
+麻烦了	ma fan le	1000
+辛苦大家了	xin ku da jia le	1000
+回头见	hui tou jian	1000
+回头再说	hui tou zai shuo	1000
+等一会儿	deng yi hui er	1000
+稍等片刻	shao deng pian ke	1000
+等会再说	deng hui zai shuo	1000
+有时间	you shi jian	1000
+有空吗	you kong ma	1000
+方便的话	fang bian de hua	1000
+方便的时候	fang bian de shi hou	1000
+没时间	mei shi jian	1000
+不一定	bu yi ding	1000
+不太清楚	bu tai qing chu	1000
+不确定	bu que ding	1000
+不知道	bu zhi dao	1000
+怎么了	zen me le	1000
+能不能	neng bu neng	1000
+对不对	dui bu dui	1000
+可以了	ke yi le	1000
+搞定了	gao ding le	1000
+没问题了	mei wen ti le	1000
+差不多了	cha bu duo le	1000
+马上到	ma shang dao	1000
+到家了	dao jia le	1000
+路上注意安全	lu shang zhu yi an quan	1000
+注意休息	zhu yi xiu xi	1000
+明天见	ming tian jian	1000
+明天再说	ming tian zai shuo	1000
+晚点联系	wan dian lian xi	1000
+早点休息	zao dian xiu xi	1000
+正常情况下	zheng chang qing kuang xia	1000
+目前来看	mu qian lai kan	1000
+这样的话	zhe yang de hua	1000
+总的来说	zong de lai shuo	1000
+暂时不用	zan shi bu yong	1000
+后面再说	hou mian zai shuo	1000
+按照之前	an zhao zhi qian	1000
+最近几天	zui jin ji tian	1000
+上个星期	shang ge xing qi	1000
+下个星期	xia ge xing qi	1000
+今天上午	jin tian shang wu	1000
+今天下午	jin tian xia wu	1000
+今天晚上	jin tian wan shang	1000
+明天上午	ming tian shang wu	1000
+明天下午	ming tian xia wu	1000
+周一上午	zhou yi shang wu	1000
+周五下午	zhou wu xia wu	1000
+请假条	qing jia tiao	1000
+补卡	bu ka	1000
+签退	qian tui	1000
+通勤	tong qin	1000
+早高峰	zao gao feng	1000
+晚高峰	wan gao feng	1000
+地下车库	di xia che ku	1000
+手机号	shou ji hao	1000
+收货地址	shou huo di zhi	1000
+快递柜	kuai di gui	1000
+快递单号	kuai di dan hao	1000
+物流信息	wu liu xin xi	1000
+包邮	bao you	1000
+付款码	fu kuan ma	1000
+收款码	shou kuan ma	1000
+满减	man jian	1000
+纸质版	zhi zhi ban	1000
+录屏	lu ping	1000
+分享链接	fen xiang lian jie	1000
+提取码	ti qu ma	1000
+群公告	qun gong gao	1000
+群消息	qun xiao xi	1000
+消息提醒	xiao xi ti xing	1000
+免打扰	mian da rao	1000
+微信群	wei xin qun	1000
+企业微信	qi ye wei xin	1000
+钉钉	ding ding	1000
+飞书	fei shu	1000
+腾讯会议	teng xun hui yi	1000
+目的地	mu di di	1000
+出发地	chu fa di	1000
+复诊	fu zhen	1000
+发票抬头	fa piao tai tou	1000
+
+# 大模型与人工智能
+语言大模型	yu yan da mo xing	1000
+基础模型	ji chu mo xing	1000
+通用大模型	tong yong da mo xing	1000
+行业大模型	hang ye da mo xing	1000
+垂直大模型	chui zhi da mo xing	1000
+多模态大模型	duo mo tai da mo xing	1000
+视觉语言模型	shi jue yu yan mo xing	1000
+视觉大模型	shi jue da mo xing	1000
+小模型	xiao mo xing	1000
+端侧大模型	duan ce da mo xing	1000
+本地大模型	ben di da mo xing	1000
+开源大模型	kai yuan da mo xing	1000
+生成式人工智能	sheng cheng shi ren gong zhi neng	1000
+生成式模型	sheng cheng shi mo xing	1000
+智能问答	zhi neng wen da	1000
+智能客服	zhi neng ke fu	1000
+智能检索	zhi neng jian suo	1000
+智能搜索	zhi neng sou suo	1000
+智能推荐	zhi neng tui jian	1000
+智能分析	zhi neng fen xi	1000
+智能运维	zhi neng yun wei	1000
+智能编程	zhi neng bian cheng	1000
+编程助手	bian cheng zhu shou	1000
+编程智能体	bian cheng zhi neng ti	1000
+智能代理	zhi neng dai li	1000
+多智能体	duo zhi neng ti	1000
+多智能体协作	duo zhi neng ti xie zuo	1000
+智能体框架	zhi neng ti kuang jia	1000
+智能体开发	zhi neng ti kai fa	1000
+智能体编排	zhi neng ti bian pai	1000
+智能体平台	zhi neng ti ping tai	1000
+智能体工作流	zhi neng ti gong zuo liu	1000
+自主规划	zi zhu gui hua	1000
+任务规划	ren wu gui hua	1000
+任务拆解	ren wu chai jie	1000
+任务分解	ren wu fen jie	1000
+任务执行	ren wu zhi xing	1000
+工具链	gong ju lian	1000
+工具集	gong ju ji	1000
+工具选择	gong ju xuan ze	1000
+并行调用	bing xing diao yong	1000
+外部工具	wai bu gong ju	1000
+模型上下文协议	mo xing shang xia wen xie yi	1000
+上下文管理	shang xia wen guan li	1000
+上下文长度	shang xia wen chang du	1000
+上下文缓存	shang xia wen huan cun	1000
+长上下文	chang shang xia wen	1000
+长文本	chang wen ben	1000
+上下文理解	shang xia wen li jie	1000
+上下文切换	shang xia wen qie huan	1000
+上下文丢失	shang xia wen diu shi	1000
+上下文信息	shang xia wen xin xi	1000
+系统提示词	xi tong ti shi ci	1000
+用户提示词	yong hu ti shi ci	1000
+提示词模板	ti shi ci mu ban	1000
+提示词工程	ti shi ci gong cheng	1000
+提示词优化	ti shi ci you hua	1000
+提示词注入	ti shi ci zhu ru	1000
+指令遵循	zhi ling zun xun	1000
+指令微调	zhi ling wei tiao	1000
+指令集	zhi ling ji	1000
+思维链	si wei lian	1000
+推理链	tui li lian	1000
+深度思考	shen du si kao	1000
+思考过程	si kao guo cheng	1000
+推理过程	tui li guo cheng	1000
+推理引擎	tui li yin qing	1000
+推理服务	tui li fu wu	1000
+模型推理	mo xing tui li	1000
+推理加速	tui li jia su	1000
+推理成本	tui li cheng ben	1000
+推理延迟	tui li yan chi	1000
+推理框架	tui li kuang jia	1000
+推理性能	tui li xing neng	1000
+模型调用	mo xing diao yong	1000
+模型接口	mo xing jie kou	1000
+模型服务	mo xing fu wu	1000
+模型训练	mo xing xun lian	1000
+模型微调	mo xing wei tiao	1000
+模型蒸馏	mo xing zheng liu	1000
+模型量化	mo xing liang hua	1000
+模型压缩	mo xing ya suo	1000
+模型评估	mo xing ping gu	1000
+模型评测	mo xing ping ce	1000
+模型选择	mo xing xuan ze	1000
+模型切换	mo xing qie huan	1000
+模型路由	mo xing lu you	1000
+模型权重	mo xing quan zhong	1000
+权重文件	quan zhong wen jian	1000
+模型架构	mo xing jia gou	1000
+模型幻觉	mo xing huan jue	1000
+幻觉问题	huan jue wen ti	1000
+事实核查	shi shi he cha	1000
+知识截止时间	zhi shi jie zhi shi jian	1000
+知识蒸馏	zhi shi zheng liu	1000
+知识图谱	zhi shi tu pu	1000
+知识检索	zhi shi jian suo	1000
+知识问答	zhi shi wen da	1000
+知识库问答	zhi shi ku wen da	1000
+企业知识库	qi ye zhi shi ku	1000
+本地知识库	ben di zhi shi ku	1000
+文档解析	wen dang jie xi	1000
+文档切片	wen dang qie pian	1000
+文本分块	wen ben fen kuai	1000
+文本切分	wen ben qie fen	1000
+文本向量	wen ben xiang liang	1000
+向量模型	xiang liang mo xing	1000
+嵌入模型	qian ru mo xing	1000
+向量嵌入	xiang liang qian ru	1000
+词向量	ci xiang liang	1000
+向量检索	xiang liang jian suo	1000
+语义检索	yu yi jian suo	1000
+全文检索	quan wen jian suo	1000
+混合检索	hun he jian suo	1000
+相似度	xiang si du	1000
+余弦相似度	yu xian xiang si du	1000
+召回率	zhao hui lv	1000
+精确率	jing que lv	1000
+重排	chong pai	1000
+重排序	chong pai xu	1000
+重排模型	chong pai mo xing	1000
+检索增强	jian suo zeng qiang	1000
+引用来源	yin yong lai yuan	1000
+结构化输出	jie gou hua shu chu	1000
+流式输出	liu shi shu chu	1000
+流式响应	liu shi xiang ying	1000
+非流式输出	fei liu shi shu chu	1000
+首字延迟	shou zi yan chi	1000
+首次响应	shou ci xiang ying	1000
+响应速度	xiang ying su du	1000
+输出速度	shu chu su du	1000
+输入长度	shu ru chang du	1000
+输出长度	shu chu chang du	1000
+最大长度	zui da chang du	1000
+令牌数	ling pai shu	1000
+令牌用量	ling pai yong liang	1000
+缓存命中	huan cun ming zhong	1000
+缓存命中率	huan cun ming zhong lv	1000
+上下文占用	shang xia wen zhan yong	1000
+采样温度	cai yang wen du	1000
+随机种子	sui ji zhong zi	1000
+训练集	xun lian ji	1000
+测试集	ce shi ji	1000
+验证集	yan zheng ji	1000
+语料	yu liao	1000
+语料库	yu liao ku	1000
+训练语料	xun lian yu liao	1000
+预训练模型	yu xun lian mo xing	1000
+后训练	hou xun lian	1000
+全量微调	quan liang wei tiao	1000
+参数高效微调	can shu gao xiao wei tiao	1000
+监督微调	jian du wei tiao	1000
+有监督学习	you jian du xue xi	1000
+无监督学习	wu jian du xue xi	1000
+自监督学习	zi jian du xue xi	1000
+强化学习	qiang hua xue xi	1000
+人类反馈	ren lei fan kui	1000
+偏好对齐	pian hao dui qi	1000
+奖励模型	jiang li mo xing	1000
+损失函数	sun shi han shu	1000
+学习率	xue xi lv	1000
+梯度下降	ti du xia jiang	1000
+反向传播	fan xiang chuan bo	1000
+过拟合	guo ni he	1000
+欠拟合	qian ni he	1000
+超参数	chao can shu	1000
+卷积神经网络	juan ji shen jing wang luo	1000
+深度神经网络	shen du shen jing wang luo	1000
+注意力机制	zhu yi li ji zhi	1000
+自注意力机制	zi zhu yi li ji zhi	1000
+多头注意力	duo tou zhu yi li	1000
+混合专家	hun he zhuan jia	1000
+专家模型	zhuan jia mo xing	1000
+扩散模型	kuo san mo xing	1000
+计算机视觉	ji suan ji shi jue	1000
+自然语言处理	zi ran yu yan chu li	1000
+大模型应用	da mo xing ying yong	1000
+图像识别	tu xiang shi bie	1000
+图像理解	tu xiang li jie	1000
+图片识别	tu pian shi bie	1000
+图片生成	tu pian sheng cheng	1000
+视频生成	shi pin sheng cheng	1000
+文本生成	wen ben sheng cheng	1000
+文本摘要	wen ben zhai yao	1000
+文本分类	wen ben fen lei	1000
+情感分析	qing gan fen xi	1000
+机器翻译	ji qi fan yi	1000
+语音转文字	yu yin zhuan wen zi	1000
+文字识别	wen zi shi bie	1000
+光学字符识别	guang xue zi fu shi bie	1000
+文字转语音	wen zi zhuan yu yin	1000
+语音对话	yu yin dui hua	1000
+文生文	wen sheng wen	1000
+图生图	tu sheng tu	1000
+图文理解	tu wen li jie	1000
+多模态理解	duo mo tai li jie	1000
+目标检测	mu biao jian ce	1000
+人脸检测	ren lian jian ce	1000
+大模型平台	da mo xing ping tai	1000
+算力资源	suan li zi yuan	1000
+算力调度	suan li tiao du	1000
+算力中心	suan li zhong xin	1000
+智算中心	zhi suan zhong xin	1000
+显存占用	xian cun zhan yong	1000
+显存不足	xian cun bu zu	1000
+并行计算	bing xing ji suan	1000
+分布式训练	fen bu shi xun lian	1000
+单卡	dan ka	1000
+多卡	duo ka	1000
+昇腾	sheng teng	1000
+英伟达	ying wei da	1000
+通义千问	tong yi qian wen	1000
+豆包	dou bao	1000
+文心一言	wen xin yi yan	1000
+深度求索	shen du qiu suo	1000
+智谱	zhi pu	1000
+讯飞星火	xun fei xing huo	1000
+硅基流动	gui ji liu dong	1000
+
+# 软件开发与运维
+前后端	qian hou duan	1000
+前后端分离	qian hou duan fen li	1000
+前端开发	qian duan kai fa	1000
+后端开发	hou duan kai fa	1000
+移动端	yi dong duan	1000
+桌面端	zhuo mian duan	1000
+浏览器端	liu lan qi duan	1000
+管理端	guan li duan	1000
+预发布环境	yu fa bu huan jing	1000
+本地环境	ben di huan jing	1000
+正式环境	zheng shi huan jing	1000
+环境配置	huan jing pei zhi	1000
+环境搭建	huan jing da jian	1000
+开发框架	kai fa kuang jia	1000
+开发语言	kai fa yu yan	1000
+开发规范	kai fa gui fan	1000
+代码规范	dai ma gui fan	1000
+源码管理	yuan ma guan li	1000
+代码库	dai ma ku	1000
+主分支	zhu fen zhi	1000
+开发分支	kai fa fen zhi	1000
+合并分支	he bing fen zhi	1000
+合并请求	he bing qing qiu	1000
+代码冲突	dai ma chong tu	1000
+解决冲突	jie jue chong tu	1000
+提交记录	ti jiao ji lu	1000
+提交代码	ti jiao dai ma	1000
+代码审查	dai ma shen cha	1000
+代码重构	dai ma chong gou	1000
+代码片段	dai ma pian duan	1000
+代码逻辑	dai ma luo ji	1000
+业务规则	ye wu gui ze	1000
+业务场景	ye wu chang jing	1000
+应用场景	ying yong chang jing	1000
+技术栈	ji shu zhan	1000
+技术架构	ji shu jia gou	1000
+系统架构	xi tong jia gou	1000
+架构设计	jia gou she ji	1000
+技术选型	ji shu xuan xing	1000
+技术债务	ji shu zhai wu	1000
+依赖包	yi lai bao	1000
+依赖管理	yi lai guan li	1000
+依赖注入	yi lai zhu ru	1000
+版本升级	ban ben sheng ji	1000
+版本回退	ban ben hui tui	1000
+版本发布	ban ben fa bu	1000
+构建脚本	gou jian jiao ben	1000
+编译失败	bian yi shi bai	1000
+编译通过	bian yi tong guo	1000
+断点调试	duan dian tiao shi	1000
+运行时	yun xing shi	1000
+运行环境	yun xing huan jing	1000
+运行日志	yun xing ri zhi	1000
+日志记录	ri zhi ji lu	1000
+日志级别	ri zhi ji bie	1000
+日志分析	ri zhi fen xi	1000
+错误日志	cuo wu ri zhi	1000
+访问日志	fang wen ri zhi	1000
+操作日志	cao zuo ri zhi	1000
+审计日志	shen ji ri zhi	1000
+异常信息	yi chang xin xi	1000
+异常处理	yi chang chu li	1000
+异常捕获	yi chang bu huo	1000
+抛出异常	pao chu yi chang	1000
+堆栈信息	dui zhan xin xi	1000
+错误码	cuo wu ma	1000
+错误提示	cuo wu ti shi	1000
+返回结果	fan hui jie guo	1000
+请求参数	qing qiu can shu	1000
+响应参数	xiang ying can shu	1000
+入参	ru can	1000
+出参	chu can	1000
+必填项	bi tian xiang	1000
+空值	kong zhi	1000
+不能为空	bu neng wei kong	1000
+布尔值	bu er zhi	1000
+枚举值	mei ju zhi	1000
+分隔符	fen ge fu	1000
+换行符	huan hang fu	1000
+转义字符	zhuan yi zi fu	1000
+编码格式	bian ma ge shi	1000
+实体类	shi ti lei	1000
+配置类	pei zhi lei	1000
+工具类	gong ju lei	1000
+回调函数	hui diao han shu	1000
+回调方法	hui diao fang fa	1000
+高并发	gao bing fa	1000
+线程安全	xian cheng an quan	1000
+死锁	si suo	1000
+互斥锁	hu chi suo	1000
+分布式锁	fen bu shi suo	1000
+乐观锁	le guan suo	1000
+悲观锁	bei guan suo	1000
+定时任务	ding shi ren wu	1000
+调度任务	diao du ren wu	1000
+批量处理	pi liang chu li	1000
+批量导入	pi liang dao ru	1000
+批量导出	pi liang dao chu	1000
+批量更新	pi liang geng xin	1000
+数据导入	shu ju dao ru	1000
+数据导出	shu ju dao chu	1000
+文件上传	wen jian shang chuan	1000
+文件下载	wen jian xia zai	1000
+上传附件	shang chuan fu jian	1000
+断点续传	duan dian xu chuan	1000
+文件路径	wen jian lu jing	1000
+相对路径	xiang dui lu jing	1000
+绝对路径	jue dui lu jing	1000
+工作目录	gong zuo mu lu	1000
+临时目录	lin shi mu lu	1000
+命令提示符	ming ling ti shi fu	1000
+脚本执行	jiao ben zhi xing	1000
+命令行工具	ming ling hang gong ju	1000
+参数配置	can shu pei zhi	1000
+配置中心	pei zhi zhong xin	1000
+注册中心	zhu ce zhong xin	1000
+服务注册	fu wu zhu ce	1000
+服务发现	fu wu fa xian	1000
+接口地址	jie kou di zhi	1000
+接口请求	jie kou qing qiu	1000
+接口返回	jie kou fan hui	1000
+接口对接	jie kou dui jie	1000
+接口联调	jie kou lian tiao	1000
+接口测试	jie kou ce shi	1000
+接口异常	jie kou yi chang	1000
+第三方接口	di san fang jie kou	1000
+开放接口	kai fang jie kou	1000
+调用方式	diao yong fang shi	1000
+请求方式	qing qiu fang shi	1000
+请求地址	qing qiu di zhi	1000
+请求头	qing qiu tou	1000
+请求体	qing qiu ti	1000
+请求报文	qing qiu bao wen	1000
+响应报文	xiang ying bao wen	1000
+响应结果	xiang ying jie guo	1000
+状态码	zhuang tai ma	1000
+超时时间	chao shi shi jian	1000
+重试机制	chong shi ji zhi	1000
+限流	xian liu	1000
+跨域请求	kua yu qing qiu	1000
+反向代理	fan xiang dai li	1000
+正向代理	zheng xiang dai li	1000
+代理服务器	dai li fu wu qi	1000
+端口映射	duan kou ying she	1000
+服务地址	fu wu di zhi	1000
+服务名称	fu wu ming cheng	1000
+服务重启	fu wu chong qi	1000
+重启服务	chong qi fu wu	1000
+启动服务	qi dong fu wu	1000
+停止服务	ting zhi fu wu	1000
+启动失败	qi dong shi bai	1000
+启动成功	qi dong cheng gong	1000
+服务异常	fu wu yi chang	1000
+服务不可用	fu wu bu ke yong	1000
+网络异常	wang luo yi chang	1000
+连接失败	lian jie shi bai	1000
+连接超时	lian jie chao shi	1000
+请求超时	qing qiu chao shi	1000
+请求失败	qing qiu shi bai	1000
+请求成功	qing qiu cheng gong	1000
+权限管理	quan xian guan li	1000
+权限控制	quan xian kong zhi	1000
+用户权限	yong hu quan xian	1000
+角色权限	jue se quan xian	1000
+菜单权限	cai dan quan xian	1000
+数据权限	shu ju quan xian	1000
+访问权限	fang wen quan xian	1000
+权限不足	quan xian bu zu	1000
+账号密码	zhang hao mi ma	1000
+登录成功	deng lu cheng gong	1000
+登录失败	deng lu shi bai	1000
+退出登录	tui chu deng lu	1000
+单点登录	dan dian deng lu	1000
+统一认证	tong yi ren zheng	1000
+统一身份认证	tong yi shen fen ren zheng	1000
+会话过期	hui hua guo qi	1000
+授权码	shou quan ma	1000
+数字证书	shu zi zheng shu	1000
+证书过期	zheng shu guo qi	1000
+安全策略	an quan ce lue	1000
+数据安全	shu ju an quan	1000
+数据加密	shu ju jia mi	1000
+安全审计	an quan shen ji	1000
+安全整改	an quan zheng gai	1000
+漏洞修复	lou dong xiu fu	1000
+发布包	fa bu bao	1000
+部署包	bu shu bao	1000
+部署环境	bu shu huan jing	1000
+部署文档	bu shu wen dang	1000
+部署方案	bu shu fang an	1000
+自动化部署	zi dong hua bu shu	1000
+镜像仓库	jing xiang cang ku	1000
+容器编排	rong qi bian pai	1000
+集群部署	ji qun bu shu	1000
+滚动更新	gun dong geng xin	1000
+热更新	re geng xin	1000
+上线时间	shang xian shi jian	1000
+上线申请	shang xian shen qing	1000
+上线方案	shang xian fang an	1000
+上线验证	shang xian yan zheng	1000
+回退方案	hui tui fang an	1000
+故障处理	gu zhang chu li	1000
+故障恢复	gu zhang hui fu	1000
+故障原因	gu zhang yuan yin	1000
+故障分析	gu zhang fen xi	1000
+故障定位	gu zhang ding wei	1000
+问题排查	wen ti pai cha	1000
+排查问题	pai cha wen ti	1000
+复现	fu xian	1000
+问题复现	wen ti fu xian	1000
+复现步骤	fu xian bu zhou	1000
+修复方案	xiu fu fang an	1000
+缺陷修复	que xian xiu fu	1000
+功能测试	gong neng ce shi	1000
+自动化测试	zi dong hua ce shi	1000
+压力测试	ya li ce shi	1000
+安全测试	an quan ce shi	1000
+测试报告	ce shi bao gao	1000
+测试数据	ce shi shu ju	1000
+测试账号	ce shi zhang hao	1000
+性能优化	xing neng you hua	1000
+性能瓶颈	xing neng ping jing	1000
+内存溢出	nei cun yi chu	1000
+资源占用	zi yuan zhan yong	1000
+向下兼容	xiang xia jian rong	1000
+监控指标	jian kong zhi biao	1000
+监控告警	jian kong gao jing	1000
+告警信息	gao jing xin xi	1000
+运维人员	yun wei ren yuan	1000
+运维管理	yun wei guan li	1000
+运维平台	yun wei ping tai	1000
+运维服务	yun wei fu wu	1000
+
+# 计算机与数据
+系统设置	xi tong she zhi	1000
+系统配置	xi tong pei zhi	1000
+系统更新	xi tong geng xin	1000
+系统版本	xi tong ban ben	1000
+任务管理器	ren wu guan li qi	1000
+资源管理器	zi yuan guan li qi	1000
+设备管理器	she bei guan li qi	1000
+开机自启	kai ji zi qi	1000
+后台运行	hou tai yun xing	1000
+默认应用	mo ren ying yong	1000
+应用商店	ying yong shang dian	1000
+软件版本	ruan jian ban ben	1000
+中央处理器	zhong yang chu li qi	1000
+图形处理器	tu xing chu li qi	1000
+内存占用	nei cun zhan yong	1000
+固态硬盘	gu tai ying pan	1000
+机械硬盘	ji xie ying pan	1000
+磁盘空间	ci pan kong jian	1000
+剩余空间	sheng yu kong jian	1000
+磁盘分区	ci pan fen qu	1000
+文件管理	wen jian guan li	1000
+文件共享	wen jian gong xiang	1000
+共享文件夹	gong xiang wen jian jia	1000
+网络共享	wang luo gong xiang	1000
+权限设置	quan xian she zhi	1000
+组合键	zu he jian	1000
+复制粘贴	fu zhi zhan tie	1000
+查找替换	cha zhao ti huan	1000
+搜索框	sou suo kuang	1000
+候选框	hou xuan kuang	1000
+五笔输入法	wu bi shu ru fa	1000
+拼音输入法	pin yin shu ru fa	1000
+英文模式	ying wen mo shi	1000
+中英文切换	zhong ying wen qie huan	1000
+标签页	biao qian ye	1000
+浏览器缓存	liu lan qi huan cun	1000
+清除缓存	qing chu huan cun	1000
+无痕模式	wu hen mo shi	1000
+扩展程序	kuo zhan cheng xu	1000
+插件管理	cha jian guan li	1000
+开发者工具	kai fa zhe gong ju	1000
+开发者模式	kai fa zhe mo shi	1000
+刷新页面	shua xin ye mian	1000
+页面加载	ye mian jia zai	1000
+页面布局	ye mian bu ju	1000
+页面跳转	ye mian tiao zhuan	1000
+导航栏	dao hang lan	1000
+下拉列表	xia la lie biao	1000
+单选框	dan xuan kuang	1000
+确认按钮	que ren an niu	1000
+刷新率	shua xin lv	1000
+扩展屏	kuo zhan ping	1000
+屏幕截图	ping mu jie tu	1000
+字体大小	zi ti da xiao	1000
+行间距	hang jian ju	1000
+边距	bian ju	1000
+对齐方式	dui qi fang shi	1000
+左对齐	zuo dui qi	1000
+右对齐	you dui qi	1000
+字体颜色	zi ti yan se	1000
+深色模式	shen se mo shi	1000
+响应式	xiang ying shi	1000
+列表页	lie biao ye	1000
+详情页	xiang qing ye	1000
+登录页	deng lu ye	1000
+数据可视化	shu ju ke shi hua	1000
+折线图	zhe xian tu	1000
+柱状图	zhu zhuang tu	1000
+饼图	bing tu	1000
+趋势图	qu shi tu	1000
+数据大屏	shu ju da ping	1000
+统计报表	tong ji bao biao	1000
+数据库连接	shu ju ku lian jie	1000
+数据库表	shu ju ku biao	1000
+表结构	biao jie gou	1000
+表名	biao ming	1000
+字段名	zi duan ming	1000
+字段类型	zi duan lei xing	1000
+字段长度	zi duan chang du	1000
+数据字典	shu ju zi dian	1000
+数据模型	shu ju mo xing	1000
+数据中台	shu ju zhong tai	1000
+数据湖	shu ju hu	1000
+大数据	da shu ju	1000
+数据治理	shu ju zhi li	1000
+数据质量	shu ju zhi liang	1000
+数据标准	shu ju biao zhun	1000
+数据口径	shu ju kou jing	1000
+数据范围	shu ju fan wei	1000
+数据清洗	shu ju qing xi	1000
+数据加工	shu ju jia gong	1000
+数据同步	shu ju tong bu	1000
+数据迁移	shu ju qian yi	1000
+数据备份	shu ju bei fen	1000
+数据校验	shu ju jiao yan	1000
+数据比对	shu ju bi dui	1000
+数据查询	shu ju cha xun	1000
+数据明细	shu ju ming xi	1000
+数据更新	shu ju geng xin	1000
+数据异常	shu ju yi chang	1000
+数据一致性	shu ju yi zhi xing	1000
+数据完整性	shu ju wan zheng xing	1000
+数据接口	shu ju jie kou	1000
+数据共享	shu ju gong xiang	1000
+主数据	zhu shu ju	1000
+原始数据	yuan shi shu ju	1000
+历史数据	li shi shu ju	1000
+实时数据	shi shi shu ju	1000
+增量数据	zeng liang shu ju	1000
+全量数据	quan liang shu ju	1000
+重复数据	chong fu shu ju	1000
+脏数据	zang shu ju	1000
+去重	qu chong	1000
+分页查询	fen ye cha xun	1000
+模糊查询	mo hu cha xun	1000
+条件查询	tiao jian cha xun	1000
+查询条件	cha xun tiao jian	1000
+关联查询	guan lian cha xun	1000
+关联关系	guan lian guan xi	1000
+唯一索引	wei yi suo yin	1000
+联合索引	lian he suo yin	1000
+索引优化	suo yin you hua	1000
+事务管理	shi wu guan li	1000
+执行计划	zhi xing ji hua	1000
+查询语句	cha xun yu ju	1000
+建表语句	jian biao yu ju	1000
+增删改查	zeng shan gai cha	1000
+逻辑删除	luo ji shan chu	1000
+物理删除	wu li shan chu	1000
+缓存更新	huan cun geng xin	1000
+缓存失效	huan cun shi xiao	1000
+清空缓存	qing kong huan cun	1000
+过期时间	guo qi shi jian	1000
+时间戳	shi jian chuo	1000
+时间范围	shi jian fan wei	1000
+时间格式	shi jian ge shi	1000
+日期格式	ri qi ge shi	1000
+开始时间	kai shi shi jian	1000
+结束时间	jie shu shi jian	1000
+创建时间	chuang jian shi jian	1000
+更新时间	geng xin shi jian	1000
+创建人	chuang jian ren	1000
+修改人	xiu gai ren	1000
+唯一标识	wei yi biao shi	1000
+网络地址	wang luo di zhi	1000
+网络配置	wang luo pei zhi	1000
+网络延迟	wang luo yan chi	1000
+网络不通	wang luo bu tong	1000
+网络故障	wang luo gu zhang	1000
+服务器地址	fu wu qi di zhi	1000
+远程连接	yuan cheng lian jie	1000
+远程桌面	yuan cheng zhuo mian	1000
+远程登录	yuan cheng deng lu	1000
+本地电脑	ben di dian nao	1000
+本地文件	ben di wen jian	1000
+主机名	zhu ji ming	1000
+子网掩码	zi wang yan ma	1000
+默认网关	mo ren wang guan	1000
+通信协议	tong xin xie yi	1000
+通讯协议	tong xun xie yi	1000
+网络协议	wang luo xie yi	1000
+长连接	chang lian jie	1000
+短连接	duan lian jie	1000
+断开连接	duan kai lian jie	1000
+重新连接	chong xin lian jie	1000
+云计算	yun ji suan	1000
+云平台	yun ping tai	1000
+云主机	yun zhu ji	1000
+私有云	si you yun	1000
+公有云	gong you yun	1000
+混合云	hun he yun	1000
+边缘计算	bian yuan ji suan	1000
+物联网	wu lian wang	1000
+数字化转型	shu zi hua zhuan xing	1000
+
+# 国网与电力业务
+国网	guo wang	1000
+国家电网	guo jia dian wang	1000
+国家电网公司	guo jia dian wang gong si	1000
+国家电网有限公司	guo jia dian wang you xian gong si	1000
+国网公司	guo wang gong si	1000
+国网总部	guo wang zong bu	1000
+国网系统	guo wang xi tong	1000
+国网电力	guo wang dian li	1000
+国网信通	guo wang xin tong	1000
+国网信通产业集团	guo wang xin tong chan ye ji tuan	1000
+国网电商	guo wang dian shang	1000
+国网客服中心	guo wang ke fu zhong xin	1000
+国网营销	guo wang ying xiao	1000
+国网数字化	guo wang shu zi hua	1000
+电网公司	dian wang gong si	1000
+省电力公司	sheng dian li gong si	1000
+省公司	sheng gong si	1000
+市公司	shi gong si	1000
+县公司	xian gong si	1000
+地市公司	di shi gong si	1000
+省级公司	sheng ji gong si	1000
+市县公司	shi xian gong si	1000
+供电所	gong dian suo	1000
+供电中心	gong dian zhong xin	1000
+供电服务中心	gong dian fu wu zhong xin	1000
+供电服务指挥中心	gong dian fu wu zhi hui zhong xin	1000
+电力调度控制中心	dian li tiao du kong zhi zhong xin	1000
+调控中心	tiao kong zhong xin	1000
+营销服务中心	ying xiao fu wu zhong xin	1000
+计量中心	ji liang zhong xin	1000
+电科院	dian ke yuan	1000
+经研院	jing yan yuan	1000
+信通公司	xin tong gong si	1000
+信通中心	xin tong zhong xin	1000
+数字化部	shu zi hua bu	1000
+运检部	yun jian bu	1000
+设备部	she bei bu	1000
+安监部	an jian bu	1000
+调控部	tiao kong bu	1000
+发展部	fa zhan bu	1000
+客户服务中心	ke hu fu wu zhong xin	1000
+台区经理	tai qu jing li	1000
+网格经理	wang ge jing li	1000
+供电营业厅	gong dian ying ye ting	1000
+网上国网	wang shang guo wang	1000
+网上营业厅	wang shang ying ye ting	1000
+掌上电力	zhang shang dian li	1000
+营销系统	ying xiao xi tong	1000
+营销业务系统	ying xiao ye wu xi tong	1000
+营销业务应用系统	ying xiao ye wu ying yong xi tong	1000
+新一代营销系统	xin yi dai ying xiao xi tong	1000
+营销数字化	ying xiao shu zi hua	1000
+营销服务	ying xiao fu wu	1000
+营销管理	ying xiao guan li	1000
+用电信息采集系统	yong dian xin xi cai ji xi tong	1000
+采集系统	cai ji xi tong	1000
+负荷管理系统	fu he guan li xi tong	1000
+新型电力负荷管理系统	xin xing dian li fu he guan li xi tong	1000
+供电服务指挥系统	gong dian fu wu zhi hui xi tong	1000
+配电自动化系统	pei dian zi dong hua xi tong	1000
+生产管理系统	sheng chan guan li xi tong	1000
+用电采集	yong dian cai ji	1000
+电力营销	dian li ying xiao	1000
+供电服务	gong dian fu wu	1000
+服务工单	fu wu gong dan	1000
+客服工单	ke fu gong dan	1000
+投诉工单	tou su gong dan	1000
+报修工单	bao xiu gong dan	1000
+抢修工单	qiang xiu gong dan	1000
+业务工单	ye wu gong dan	1000
+工单编号	gong dan bian hao	1000
+工单状态	gong dan zhuang tai	1000
+工单处理	gong dan chu li	1000
+工单派发	gong dan pai fa	1000
+工单流转	gong dan liu zhuan	1000
+工单归档	gong dan gui dang	1000
+工单闭环	gong dan bi huan	1000
+派单	pai dan	1000
+转派	zhuan pai	1000
+退单	tui dan	1000
+回单	hui dan	1000
+催办	cui ban	1000
+业务受理	ye wu shou li	1000
+业务办理	ye wu ban li	1000
+办理时限	ban li shi xian	1000
+办电	ban dian	1000
+办电申请	ban dian shen qing	1000
+用电申请	yong dian shen qing	1000
+用电报装	yong dian bao zhuang	1000
+业扩	ye kuo	1000
+业扩报装	ye kuo bao zhuang	1000
+业扩工程	ye kuo gong cheng	1000
+业扩流程	ye kuo liu cheng	1000
+业扩配套	ye kuo pei tao	1000
+低压报装	di ya bao zhuang	1000
+高压报装	gao ya bao zhuang	1000
+增容	zeng rong	1000
+减容	jian rong	1000
+复容	fu rong	1000
+迁址	qian zhi	1000
+移表	yi biao	1000
+换表	huan biao	1000
+拆表	chai biao	1000
+装表	zhuang biao	1000
+装表接电	zhuang biao jie dian	1000
+送电	song dian	1000
+接火	jie huo	1000
+现场勘查	xian chang kan cha	1000
+供电方案	gong dian fang an	1000
+方案答复	fang an da fu	1000
+设计审查	she ji shen cha	1000
+中间检查	zhong jian jian cha	1000
+竣工检验	jun gong jian yan	1000
+供用电合同	gong yong dian he tong	1000
+供电合同	gong dian he tong	1000
+购售电合同	gou shou dian he tong	1000
+合同容量	he tong rong liang	1000
+运行容量	yun xing rong liang	1000
+报装容量	bao zhuang rong liang	1000
+用电容量	yong dian rong liang	1000
+用电地址	yong dian di zhi	1000
+供电单位	gong dian dan wei	1000
+供电区域	gong dian qu yu	1000
+供电电压	gong dian dian ya	1000
+电压等级	dian ya deng ji	1000
+供电方式	gong dian fang shi	1000
+用电类别	yong dian lei bie	1000
+用电性质	yong dian xing zhi	1000
+用电类型	yong dian lei xing	1000
+用电客户	yong dian ke hu	1000
+用电户	yong dian hu	1000
+电力用户	dian li yong hu	1000
+高压用户	gao ya yong hu	1000
+低压用户	di ya yong hu	1000
+专变用户	zhuan bian yong hu	1000
+公变用户	gong bian yong hu	1000
+居民用户	ju min yong hu	1000
+非居民用户	fei ju min yong hu	1000
+工商业用户	gong shang ye yong hu	1000
+大工业用户	da gong ye yong hu	1000
+一般工商业	yi ban gong shang ye	1000
+居民用电	ju min yong dian	1000
+工商业用电	gong shang ye yong dian	1000
+农业用电	nong ye yong dian	1000
+临时用电	lin shi yong dian	1000
+重要用户	zhong yao yong hu	1000
+重点用户	zhong dian yong hu	1000
+用户编号	yong hu bian hao	1000
+用电户号	yong dian hu hao	1000
+户号	hu hao	1000
+客户编号	ke hu bian hao	1000
+客户档案	ke hu dang an	1000
+用户档案	yong hu dang an	1000
+计量档案	ji liang dang an	1000
+设备档案	she bei dang an	1000
+计量点	ji liang dian	1000
+计量点编号	ji liang dian bian hao	1000
+采集点	cai ji dian	1000
+测量点	ce liang dian	1000
+关口表	guan kou biao	1000
+电能表	dian neng biao	1000
+智能电表	zhi neng dian biao	1000
+智能电能表	zhi neng dian neng biao	1000
+表计	biao ji	1000
+表号	biao hao	1000
+表箱	biao xiang	1000
+电表箱	dian biao xiang	1000
+计量箱	ji liang xiang	1000
+计量装置	ji liang zhuang zhi	1000
+计量器具	ji liang qi ju	1000
+互感器	hu gan qi	1000
+电流互感器	dian liu hu gan qi	1000
+电压互感器	dian ya hu gan qi	1000
+电流变比	dian liu bian bi	1000
+电压变比	dian ya bian bi	1000
+变比	bian bi	1000
+倍率	bei lv	1000
+综合倍率	zong he bei lv	1000
+电能计量	dian neng ji liang	1000
+计量管理	ji liang guan li	1000
+计量异常	ji liang yi chang	1000
+计量故障	ji liang gu zhang	1000
+计量设备	ji liang she bei	1000
+计量资产	ji liang zi chan	1000
+资产编号	zi chan bian hao	1000
+集中器	ji zhong qi	1000
+采集器	cai ji qi	1000
+采集终端	cai ji zhong duan	1000
+负控终端	fu kong zhong duan	1000
+专变终端	zhuan bian zhong duan	1000
+融合终端	rong he zhong duan	1000
+智能融合终端	zhi neng rong he zhong duan	1000
+终端在线率	zhong duan zai xian lv	1000
+采集成功率	cai ji cheng gong lv	1000
+采集失败	cai ji shi bai	1000
+采集异常	cai ji yi chang	1000
+采集任务	cai ji ren wu	1000
+采集数据	cai ji shu ju	1000
+数据召测	shu ju zhao ce	1000
+召测	zhao ce	1000
+补采	bu cai	1000
+日冻结	ri dong jie	1000
+月冻结	yue dong jie	1000
+冻结数据	dong jie shu ju	1000
+示数	shi shu	1000
+表底	biao di	1000
+止码	zhi ma	1000
+抄表员	chao biao yuan	1000
+抄表段	chao biao duan	1000
+抄表日	chao biao ri	1000
+抄表周期	chao biao zhou qi	1000
+抄表计划	chao biao ji hua	1000
+抄表数据	chao biao shu ju	1000
+远程抄表	yuan cheng chao biao	1000
+自动抄表	zi dong chao biao	1000
+抄表核算	chao biao he suan	1000
+电费核算	dian fei he suan	1000
+电费发行	dian fei fa xing	1000
+电费回收	dian fei hui shou	1000
+电费收缴	dian fei shou jiao	1000
+电费账单	dian fei zhang dan	1000
+电费结算	dian fei jie suan	1000
+电费清单	dian fei qing dan	1000
+电费通知单	dian fei tong zhi dan	1000
+电费电价	dian fei dian jia	1000
+电价政策	dian jia zheng ce	1000
+销售电价	xiao shou dian jia	1000
+目录电价	mu lu dian jia	1000
+上网电价	shang wang dian jia	1000
+分时电价	fen shi dian jia	1000
+峰谷电价	feng gu dian jia	1000
+阶梯电价	jie ti dian jia	1000
+代理购电	dai li gou dian	1000
+代理购电价格	dai li gou dian jia ge	1000
+市场化交易	shi chang hua jiao yi	1000
+电力交易	dian li jiao yi	1000
+电力市场	dian li shi chang	1000
+绿电交易	lv dian jiao yi	1000
+绿证	lv zheng	1000
+购电	gou dian	1000
+售电	shou dian	1000
+供电量	gong dian liang	1000
+购电量	gou dian liang	1000
+售电量	shou dian liang	1000
+用电量	yong dian liang	1000
+上网电量	shang wang dian liang	1000
+结算电量	jie suan dian liang	1000
+计费电量	ji fei dian liang	1000
+抄见电量	chao jian dian liang	1000
+有功电量	you gong dian liang	1000
+无功电量	wu gong dian liang	1000
+电量电费	dian liang dian fei	1000
+基本电费	ji ben dian fei	1000
+电度电费	dian du dian fei	1000
+力调电费	li tiao dian fei	1000
+功率因数	gong lv yin shu	1000
+功率因数调整电费	gong lv yin shu tiao zheng dian fei	1000
+容量电费	rong liang dian fei	1000
+需量电费	xu liang dian fei	1000
+最大需量	zui da xu liang	1000
+平段	ping duan	1000
+谷段	gu duan	1000
+峰谷时段	feng gu shi duan	1000
+退补	tui bu	1000
+电费退补	dian fei tui bu	1000
+退补电量	tui bu dian liang	1000
+退补电费	tui bu dian fei	1000
+电量退补	dian liang tui bu	1000
+催费	cui fei	1000
+余额不足	yu e bu zu	1000
+欠费停电	qian fei ting dian	1000
+停复电	ting fu dian	1000
+复电	fu dian	1000
+远程费控	yuan cheng fei kong	1000
+费控	fei kong	1000
+风险防控	feng xian fang kong	1000
+用电检查	yong dian jian cha	1000
+反窃电	fan qie dian	1000
+窃电	qie dian	1000
+违约用电	wei yue yong dian	1000
+线损	xian sun	1000
+线损率	xian sun lv	1000
+台区线损	tai qu xian sun	1000
+低压线损	di ya xian sun	1000
+分线线损	fen xian xian sun	1000
+同期线损	tong qi xian sun	1000
+理论线损	li lun xian sun	1000
+管理线损	guan li xian sun	1000
+线损治理	xian sun zhi li	1000
+高损台区	gao sun tai qu	1000
+负损台区	fu sun tai qu	1000
+异常台区	yi chang tai qu	1000
+台区	tai qu	1000
+台区编号	tai qu bian hao	1000
+台区名称	tai qu ming cheng	1000
+台区户变关系	tai qu hu bian guan xi	1000
+户变关系	hu bian guan xi	1000
+营配贯通	ying pei guan tong	1000
+营配调贯通	ying pei diao guan tong	1000
+营配融合	ying pei rong he	1000
+配电网	pei dian wang	1000
+配网	pei wang	1000
+主网	zhu wang	1000
+输电网	shu dian wang	1000
+农网	nong wang	1000
+电网建设	dian wang jian she	1000
+电网运行	dian wang yun xing	1000
+新型电力系统	xin xing dian li xi tong	1000
+新型配电系统	xin xing pei dian xi tong	1000
+智能电网	zhi neng dian wang	1000
+智能配电网	zhi neng pei dian wang	1000
+配电变压器	pei dian bian ya qi	1000
+配变	pei bian	1000
+主变	zhu bian	1000
+公变	gong bian	1000
+专变	zhuan bian	1000
+箱变	xiang bian	1000
+柱上变压器	zhu shang bian ya qi	1000
+开关站	kai guan zhan	1000
+开闭所	kai bi suo	1000
+环网柜	huan wang gui	1000
+配电室	pei dian shi	1000
+配电房	pei dian fang	1000
+馈线	kui xian	1000
+线路名称	xian lu ming cheng	1000
+配电线路	pei dian xian lu	1000
+输电线路	shu dian xian lu	1000
+架空线路	jia kong xian lu	1000
+电缆线路	dian lan xian lu	1000
+杆塔	gan ta	1000
+电杆	dian gan	1000
+杆号	gan hao	1000
+隔离开关	ge li kai guan	1000
+分段开关	fen duan kai guan	1000
+联络开关	lian luo kai guan	1000
+熔断器	rong duan qi	1000
+避雷器	bi lei qi	1000
+接地线	jie di xian	1000
+接地故障	jie di gu zhang	1000
+短路故障	duan lu gu zhang	1000
+故障指示器	gu zhang zhi shi qi	1000
+继电保护	ji dian bao hu	1000
+自动重合闸	zi dong chong he zha	1000
+跳闸	tiao zha	1000
+合闸	he zha	1000
+拉闸	la zha	1000
+分闸	fen zha	1000
+计划停电	ji hua ting dian	1000
+临时停电	lin shi ting dian	1000
+故障停电	gu zhang ting dian	1000
+停电计划	ting dian ji hua	1000
+停电通知	ting dian tong zhi	1000
+停电范围	ting dian fan wei	1000
+停电时间	ting dian shi jian	1000
+停电时长	ting dian shi chang	1000
+停电信息	ting dian xin xi	1000
+恢复供电	hui fu gong dian	1000
+供电可靠性	gong dian ke kao xing	1000
+供电可靠率	gong dian ke kao lv	1000
+电能质量	dian neng zhi liang	1000
+电压合格率	dian ya he ge lv	1000
+低电压	di dian ya	1000
+过电压	guo dian ya	1000
+三相不平衡	san xiang bu ping heng	1000
+重过载	zhong guo zai	1000
+过载	guo zai	1000
+负载率	fu zai lv	1000
+负荷率	fu he lv	1000
+电力负荷	dian li fu he	1000
+用电负荷	yong dian fu he	1000
+最大负荷	zui da fu he	1000
+负荷曲线	fu he qu xian	1000
+负荷预测	fu he yu ce	1000
+负荷管理	fu he guan li	1000
+需求响应	xu qiu xiang ying	1000
+有序用电	you xu yong dian	1000
+削峰填谷	xue feng tian gu	1000
+迎峰度夏	ying feng du xia	1000
+迎峰度冬	ying feng du dong	1000
+电力保供	dian li bao gong	1000
+保供电	bao gong dian	1000
+应急抢修	ying ji qiang xiu	1000
+故障抢修	gu zhang qiang xiu	1000
+抢修人员	qiang xiu ren yuan	1000
+到达现场	dao da xian chang	1000
+现场作业	xian chang zuo ye	1000
+现场核查	xian chang he cha	1000
+现场消缺	xian chang xiao que	1000
+隐患排查	yin huan pai cha	1000
+隐患治理	yin huan zhi li	1000
+设备巡视	she bei xun shi	1000
+设备检修	she bei jian xiu	1000
+检修计划	jian xiu ji hua	1000
+带电作业	dai dian zuo ye	1000
+不停电作业	bu ting dian zuo ye	1000
+安全管控	an quan guan kong	1000
+工作票	gong zuo piao	1000
+操作票	cao zuo piao	1000
+两票三制	liang piao san zhi	1000
+工作负责人	gong zuo fu ze ren	1000
+工作许可人	gong zuo xu ke ren	1000
+工作班成员	gong zuo ban cheng yuan	1000
+工作现场	gong zuo xian chang	1000
+风险预警	feng xian yu jing	1000
+作业风险	zuo ye feng xian	1000
+配电自动化	pei dian zi dong hua	1000
+调度自动化	diao du zi dong hua	1000
+电网调度	dian wang diao du	1000
+电力调度	dian li tiao du	1000
+电力监控系统	dian li jian kong xi tong	1000
+电力专网	dian li zhuan wang	1000
+信息内网	xin xi nei wang	1000
+信息外网	xin xi wai wang	1000
+内外网	nei wai wang	1000
+一体化平台	yi ti hua ping tai	1000
+数字电网	shu zi dian wang	1000
+电力物联网	dian li wu lian wang	1000
+综合能源	zong he neng yuan	1000
+综合能源服务	zong he neng yuan fu wu	1000
+能效管理	neng xiao guan li	1000
+能耗分析	neng hao fen xi	1000
+双碳	shuang tan	1000
+碳排放	tan pai fang	1000
+碳达峰	tan da feng	1000
+碳中和	tan zhong he	1000
+分布式光伏	fen bu shi guang fu	1000
+光伏发电	guang fu fa dian	1000
+光伏电站	guang fu dian zhan	1000
+光伏并网	guang fu bing wang	1000
+光伏用户	guang fu yong hu	1000
+并网申请	bing wang shen qing	1000
+并网点	bing wang dian	1000
+并网容量	bing wang rong liang	1000
+自发自用	zi fa zi yong	1000
+余电上网	yu dian shang wang	1000
+全额上网	quan e shang wang	1000
+新能源消纳	xin neng yuan xiao na	1000
+储能	chu neng	1000
+储能电站	chu neng dian zhan	1000
+新型储能	xin xing chu neng	1000
+用户侧储能	yong hu ce chu neng	1000
+虚拟电厂	xu ni dian chang	1000
+充电设施	chong dian she shi	1000
+充电站	chong dian zhan	1000
+充换电	chong huan dian	1000
+充电负荷	chong dian fu he	1000
+千瓦时	qian wa shi	1000
+千伏安	qian fu an	1000
+兆瓦	zhao wa	1000
+有功功率	you gong gong lv	1000
+无功功率	wu gong gong lv	1000
+额定电压	e ding dian ya	1000
+额定电流	e ding dian liu	1000
+
+# 办公与项目协作
+收到谢谢	shou dao xie xie	1000
+好的收到	hao de shou dao	1000
+收到请回复	shou dao qing hui fu	1000
+请查收	qing cha shou	1000
+请审阅	qing shen yue	1000
+请审核	qing shen he	1000
+请审批	qing shen pi	1000
+请核实	qing he shi	1000
+请知悉	qing zhi xi	1000
+请关注	qing guan zhu	1000
+请指示	qing zhi shi	1000
+请批示	qing pi shi	1000
+请回复	qing hui fu	1000
+请反馈	qing fan kui	1000
+请配合	qing pei he	1000
+请尽快处理	qing jin kuai chu li	1000
+请及时处理	qing ji shi chu li	1000
+请稍等	qing shao deng	1000
+请见附件	qing jian fu jian	1000
+详见附件	xiang jian fu jian	1000
+附件如下	fu jian ru xia	1000
+具体如下	ju ti ru xia	1000
+情况如下	qing kuang ru xia	1000
+以上内容	yi shang nei rong	1000
+以上情况	yi shang qing kuang	1000
+以上问题	yi shang wen ti	1000
+相关情况	xiang guan qing kuang	1000
+相关人员	xiang guan ren yuan	1000
+有关要求	you guan yao qiu	1000
+工作要求	gong zuo yao qiu	1000
+按照要求	an zhao yao qiu	1000
+根据要求	gen ju yao qiu	1000
+按照通知	an zhao tong zhi	1000
+按照计划	an zhao ji hua	1000
+按需调整	an xu tiao zheng	1000
+根据实际情况	gen ju shi ji qing kuang	1000
+如有疑问	ru you yi wen	1000
+随时联系	sui shi lian xi	1000
+及时沟通	ji shi gou tong	1000
+感谢支持	gan xie zhi chi	1000
+感谢配合	gan xie pei he	1000
+感谢理解	gan xie li jie	1000
+麻烦看一下	ma fan kan yi xia	1000
+麻烦确认一下	ma fan que ren yi xia	1000
+帮忙看一下	bang mang kan yi xia	1000
+帮忙确认一下	bang mang que ren yi xia	1000
+确认一下	que ren yi xia	1000
+核实一下	he shi yi xia	1000
+检查一下	jian cha yi xia	1000
+发我一下	fa wo yi xia	1000
+我看一下	wo kan yi xia	1000
+我查一下	wo cha yi xia	1000
+我确认一下	wo que ren yi xia	1000
+我这边	wo zhe bian	1000
+你那边	ni na bian	1000
+稍后回复	shao hou hui fu	1000
+稍后处理	shao hou chu li	1000
+尽快处理	jin kuai chu li	1000
+抓紧处理	zhua jin chu li	1000
+已收到	yi shou dao	1000
+已确认	yi que ren	1000
+已完成	yi wan cheng	1000
+已处理	yi chu li	1000
+已解决	yi jie jue	1000
+已修复	yi xiu fu	1000
+已提交	yi ti jiao	1000
+已更新	yi geng xin	1000
+已上线	yi shang xian	1000
+已部署	yi bu shu	1000
+已反馈	yi fan kui	1000
+已发送	yi fa song	1000
+已同步	yi tong bu	1000
+已审核	yi shen he	1000
+已通过	yi tong guo	1000
+已关闭	yi guan bi	1000
+待确认	dai que ren	1000
+待处理	dai chu li	1000
+待审核	dai shen he	1000
+待审批	dai shen pi	1000
+待提交	dai ti jiao	1000
+待办	dai ban	1000
+已办	yi ban	1000
+处理中	chu li zhong	1000
+进行中	jin xing zhong	1000
+暂未完成	zan wei wan cheng	1000
+暂无问题	zan wu wen ti	1000
+暂无异常	zan wu yi chang	1000
+处理完成	chu li wan cheng	1000
+处理情况	chu li qing kuang	1000
+问题描述	wen ti miao shu	1000
+问题原因	wen ti yuan yin	1000
+问题清单	wen ti qing dan	1000
+问题整改	wen ti zheng gai	1000
+整改情况	zheng gai qing kuang	1000
+整改完成	zheng gai wan cheng	1000
+整改报告	zheng gai bao gao	1000
+闭环管理	bi huan guan li	1000
+跟踪落实	gen zong luo shi	1000
+工作进展	gong zuo jin zhan	1000
+本周工作	ben zhou gong zuo	1000
+下周计划	xia zhou ji hua	1000
+汇报材料	hui bao cai liao	1000
+汇报内容	hui bao nei rong	1000
+汇报时间	hui bao shi jian	1000
+本周总结	ben zhou zong jie	1000
+下月计划	xia yue ji hua	1000
+工作日报	gong zuo ri bao	1000
+工作周报	gong zuo zhou bao	1000
+项目周报	xiang mu zhou bao	1000
+项目计划	xiang mu ji hua	1000
+项目立项	xiang mu li xiang	1000
+项目启动	xiang mu qi dong	1000
+项目交付	xiang mu jiao fu	1000
+项目验收	xiang mu yan shou	1000
+项目结算	xiang mu jie suan	1000
+项目负责人	xiang mu fu ze ren	1000
+项目成员	xiang mu cheng yuan	1000
+对接人	dui jie ren	1000
+责任单位	ze ren dan wei	1000
+牵头部门	qian tou bu men	1000
+配合部门	pei he bu men	1000
+任务分工	ren wu fen gong	1000
+时间节点	shi jian jie dian	1000
+完成时间	wan cheng shi jian	1000
+计划完成时间	ji hua wan cheng shi jian	1000
+预计完成时间	yu ji wan cheng shi jian	1000
+实际完成时间	shi ji wan cheng shi jian	1000
+计划安排	ji hua an pai	1000
+进度安排	jin du an pai	1000
+进度跟踪	jin du gen zong	1000
+进度管理	jin du guan li	1000
+工作量评估	gong zuo liang ping gu	1000
+人天	ren tian	1000
+人月	ren yue	1000
+需求调研	xu qiu diao yan	1000
+需求沟通	xu qiu gou tong	1000
+需求确认	xu qiu que ren	1000
+需求变更	xu qiu bian geng	1000
+需求梳理	xu qiu shu li	1000
+需求说明书	xu qiu shuo ming shu	1000
+需求清单	xu qiu qing dan	1000
+业务需求	ye wu xu qiu	1000
+功能需求	gong neng xu qiu	1000
+需求开发	xu qiu kai fa	1000
+需求管理	xu qiu guan li	1000
+需求对接	xu qiu dui jie	1000
+业务数据	ye wu shu ju	1000
+业务功能	ye wu gong neng	1000
+业务模块	ye wu mo kuai	1000
+功能清单	gong neng qing dan	1000
+功能优化	gong neng you hua	1000
+功能实现	gong neng shi xian	1000
+功能说明	gong neng shuo ming	1000
+功能验证	gong neng yan zheng	1000
+系统功能	xi tong gong neng	1000
+系统开发	xi tong kai fa	1000
+系统测试	xi tong ce shi	1000
+系统上线	xi tong shang xian	1000
+系统运维	xi tong yun wei	1000
+系统升级	xi tong sheng ji	1000
+系统优化	xi tong you hua	1000
+可行性研究	ke xing xing yan jiu	1000
+可研报告	ke yan bao gao	1000
+建设方案	jian she fang an	1000
+概要设计	gai yao she ji	1000
+详细设计	xiang xi she ji	1000
+原型图	yuan xing tu	1000
+架构图	jia gou tu	1000
+时序图	shi xu tu	1000
+操作手册	cao zuo shou ce	1000
+用户手册	yong hu shou ce	1000
+操作步骤	cao zuo bu zhou	1000
+操作流程	cao zuo liu cheng	1000
+培训材料	pei xun cai liao	1000
+验收材料	yan shou cai liao	1000
+验收报告	yan shou bao gao	1000
+验收标准	yan shou biao zhun	1000
+验收申请	yan shou shen qing	1000
+交付物	jiao fu wu	1000
+成果物	cheng guo wu	1000
+技术规范书	ji shu gui fan shu	1000
+投标文件	tou biao wen jian	1000
+中标通知书	zhong biao tong zhi shu	1000
+采购申请	cai gou shen qing	1000
+采购合同	cai gou he tong	1000
+合同编号	he tong bian hao	1000
+合同金额	he tong jin e	1000
+合同签订	he tong qian ding	1000
+合同管理	he tong guan li	1000
+付款申请	fu kuan shen qing	1000
+付款流程	fu kuan liu cheng	1000
+开票信息	kai piao xin xi	1000
+发票号码	fa piao hao ma	1000
+财务报销	cai wu bao xiao	1000
+出差申请	chu chai shen qing	1000
+报销单	bao xiao dan	1000
+审批流程	shen pi liu cheng	1000
+审批意见	shen pi yi jian	1000
+审批通过	shen pi tong guo	1000
+提交审核	ti jiao shen he	1000
+提交审批	ti jiao shen pi	1000
+流程审批	liu cheng shen pi	1000
+流程节点	liu cheng jie dian	1000
+审批人	shen pi ren	1000
+抄送人	chao song ren	1000
+邮件附件	you jian fu jian	1000
+通知公告	tong zhi gong gao	1000
+会议通知	hui yi tong zhi	1000
+会议时间	hui yi shi jian	1000
+会议地点	hui yi di dian	1000
+会议主题	hui yi zhu ti	1000
+参会人员	can hui ren yuan	1000
+参会单位	can hui dan wei	1000
+会议安排	hui yi an pai	1000
+会议链接	hui yi lian jie	1000
+线上会议	xian shang hui yi	1000
+线下会议	xian xia hui yi	1000
+专题会议	zhuan ti hui yi	1000
+项目例会	xiang mu li hui	1000
+评审会	ping shen hui	1000
+启动会	qi dong hui	1000
+会议材料	hui yi cai liao	1000
+会议内容	hui yi nei rong	1000
+会议结论	hui yi jie lun	1000
+会议要求	hui yi yao qiu	1000
+沟通协调	gou tong xie tiao	1000
+沟通交流	gou tong jiao liu	1000
+现场支持	xian chang zhi chi	1000
+现场实施	xian chang shi shi	1000
+现场服务	xian chang fu wu	1000
+远程支持	yuan cheng zhi chi	1000
+联调测试	lian tiao ce shi	1000
+配合测试	pei he ce shi	1000
+联合调试	lian he tiao shi	1000
+正式上线	zheng shi shang xian	1000
+运行状态	yun xing zhuang tai	1000
+统计口径	tong ji kou jing	1000
+统计周期	tong ji zhou qi	1000
+数据来源	shu ju lai yuan	1000
+数据填报	shu ju tian bao	1000
+信息填报	xin xi tian bao	1000
+填报要求	tian bao yao qiu	1000
+收集整理	shou ji zheng li	1000
+汇总整理	hui zong zheng li	1000
+信息汇总	xin xi hui zong	1000
+数据汇总	shu ju hui zong	1000
+反馈意见	fan kui yi jian	1000
+修改意见	xiu gai yi jian	1000
+补充说明	bu chong shuo ming	1000
+情况说明	qing kuang shuo ming	1000
+特此说明	te ci shuo ming	1000
+其他事项	qi ta shi xiang	1000
+后续工作	hou xu gong zuo	1000
+下一步工作	xia yi bu gong zuo	1000
+下一步计划	xia yi bu ji hua	1000
+持续跟进	chi xu gen jin	1000
+持续优化	chi xu you hua	1000
+
+# 已有扩展词互补
+发版	fa ban	1000
+预发	yu fa	1000
+走查	zou cha	1000
+卡顿	ka dun	1000
+分库	fen ku	1000
+分表	fen biao	1000
+主从	zhu cong	1000
+缩容	suo rong	1000
+埋点	mai dian	1000
+压测	ya ce	1000
+单测	dan ce	1000
+热修	re xiu	1000
+封板	feng ban	1000
+全量	quan liang	1000
+发单	fa dan	1000
+灾备	zai bei	1000
+双活	shuang huo	1000
+鉴权	jian quan	1000
+验签	yan qian	1000
+弹窗	dan chuang	1000
+长按	chang an	1000
+沙箱	sha xiang	1000
+协程	xie cheng	1000
+中台	zhong tai	1000
+拉新	la xin	1000
+促活	cu huo	1000
+周会	zhou hui	1000
+晨会	chen hui	1000
+站会	zhan hui	1000
+打款	da kuan	1000
+背调	bei diao	1000
+竞业	jing ye	1000
+调薪	tiao xin	1000
+涨薪	zhang xin	1000
+结项	jie xiang	1000
+调岗	tiao gang	1000
+驻场	zhu chang	1000
+用印	yong yin	1000
+面签	mian qian	1000
+网签	wang qian	1000
+电签	dian qian	1000
+税号	shui hao	1000
+进项	jin xiang	1000
+销项	xiao xiang	1000
+普票	pu piao	1000
+专票	zhuan piao	1000
+断缴	duan jiao	1000
+车贷	che dai	1000
+等额	deng e	1000
+核保	he bao	1000
+定损	ding sun	1000
+交强	jiao qiang	1000
+剐蹭	gua ceng	1000
+雨刮	yu gua	1000
+重疾	zhong ji	1000
+民宿	min su	1000
+限号	xian hao	1000
+追剧	zhui ju	1000
+电竞	dian jing	1000
+雾霾	wu mai	1000
+插排	cha pai	1000
+湿巾	shi jin	1000
+门卡	men ka	1000
+微博	wei bo	1000
+知乎	zhi hu	1000
+高德	gao de	1000
+邮储	you chu	1000
