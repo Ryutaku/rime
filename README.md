@@ -56,6 +56,7 @@
 
 - 手工词保存在 `custom_phrase.dict.yaml` 中，每行依次是词语、编码和权重，用 Tab 分隔；由 `wubi86.dict.yaml` 导入主词库，与主词库共享动态词频排序。造词后台的备份在用户文件夹的 `backups\manual_phrase\` 里。
 - 动态词频和已学词条保存在小狼毫本机的用户词库中。换电脑时，可以先在小狼毫的「用户词典管理」里导出，再到新电脑导入。
+- 仓库目录本身不是小狼毫的工作目录，小狼毫只读取用户文件夹（默认 `%APPDATA%\Rime`，以「【小狼毫】用户文件夹」菜单打开的目录为准）。无论在仓库里改了词库，还是 `git pull` 拉到了新的词库提交，都要把 `user-data/` 里对应的文件同步到用户文件夹并重新部署后才会生效。同步 `custom_phrase.dict.yaml` 时以合并词条为主，不要直接覆盖掉本机尚未提交回仓库的自造词。
 - 通用补词写在 `user-data/` 里的 `wubi86_extra.dict.yaml` 和 `pinyin_simp_extra.dict.yaml`，两份扩展分别由对应的基础词库加载。修改词库或配置后，需要重新部署。
 - 造词快捷键没反应时，先确认后台已运行、配置已重新部署。后台报错时，可以在用户文件夹的 `extensions\manual_phrase\resident-error.log` 查看原因。
 
